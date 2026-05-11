@@ -1,0 +1,10 @@
+<div class="card">
+  <h3>{{ fair().activityName }}</h3>
+
+  <p><strong>Comarca:</strong> {{ fair().regionName }}</p>
+  <p><strong>Població:</strong> {{ fair().municipalityName }}</p>
+
+  <button (click)="toggleFavorite()">
+    {{ isFavorite() ? 'Desmarcar com a preferida' : 'Marcar com a preferida' }}
+  </button>
+</div>

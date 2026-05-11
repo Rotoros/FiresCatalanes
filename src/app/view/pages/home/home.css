@@ -1,0 +1,65 @@
+.home-container {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 24px;
+  padding: 24px;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* IZQUIERDA */
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* TARJETAS GENERALES */
+.selector-block,
+.fires-block,
+.right-panel {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* efecto hover suave */
+.selector-block:hover,
+.fires-block:hover,
+.right-panel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* títulos */
+h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #1f2937;
+}
+
+/* texto */
+p {
+  color: #4b5563;
+}
+
+/* PANEL DERECHO DESTACADO */
+.right-panel {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+  border-left: 4px solid #6366f1;
+}
+
+/* selector con acento */
+.selector-block {
+  border-left: 4px solid #60b8db;
+}
+
+/* fires con acento */
+.fires-block {
+  border-left: 4px solid #009688;
+}

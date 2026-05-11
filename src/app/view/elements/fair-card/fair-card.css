@@ -1,0 +1,65 @@
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+
+  padding: 16px 18px;
+  margin-bottom: 14px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* efecto hover card */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* título */
+.card h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* textos */
+.card p {
+  margin: 6px 0;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+/* botón */
+button {
+  margin-top: 12px;
+  padding: 8px 14px;
+
+  border-radius: 10px;
+  border: 1px solid transparent;
+
+  cursor: pointer;
+
+  font-weight: 500;
+  font-size: 13px;
+
+  background: #f3f4f6;
+  color: #374151;
+
+  transition: all 0.2s ease;
+}
+
+/* hover botón */
+button:hover {
+  background: #e0f2fe;
+  color: #0369a1;
+  border-color: #bae6fd;
+  transform: translateY(-1px);
+}
+
+/* estado activo (cuando es favorito) */
+button:active {
+  transform: scale(0.98);
+}

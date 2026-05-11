@@ -1,0 +1,21 @@
+<div class="selector-page">
+
+  <h2>Selector de Fires</h2>
+
+  <!-- SELECTOR DE COMARCA -->
+  <comarca-list 
+    [fairs]="fairs"
+    (comarcaSelected)="selected = $event">
+  </comarca-list>
+
+  <p><strong>Has seleccionat:</strong> {{ selected || '---' }}</p>
+
+  <h2>Llistat de fires</h2>
+
+  @if(filteredFairs.length > 0) {
+    <fair-list [fairs]="filteredFairs"></fair-list>
+  } @else {
+    <p>No hi ha fires disponibles.</p>
+  }
+
+</div>

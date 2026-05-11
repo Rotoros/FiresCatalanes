@@ -1,0 +1,7 @@
+<h2>Fires de la comarca: {{ name }}</h2>
+
+@if(filtered.length > 0) {
+  <fair-list [fairs]="filtered"></fair-list>
+} @else {
+  <p>No hi ha fires en aquesta comarca.</p>
+}

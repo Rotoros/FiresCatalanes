@@ -1,0 +1,7 @@
+<select (change)="selectComarca($event)">
+  <option value=""></option>
+
+  @for(c of comarques(); track c) {
+    <option [value]="c">{{ c }}</option>
+  }
+</select>
